@@ -1,0 +1,75 @@
+{
+  "goal": "Given the company name Zerodha, produce a short competitive-landscape brief",
+  "interpretation": "Produce a competitive landscape brief for the Indian brokerage firm Zerodha by identifying its top competitors and their market positions.",
+  "assumptions": [
+    "Zerodha refers to the Indian financial services company known for discount brokerage.",
+    "The competitive landscape should focus primarily on Indian stockbrokers like Groww, Angel One, Upstox, and ICICI Direct."
+  ],
+  "summary": "Zerodha operates as a major Indian financial services company and discount broker, currently positioned as the third-largest stockbroker in India as of late 2026. It holds approximately 14.5% market share with roughly 67.59 lakh active clients, having recently lost about 33,000 clients. The competitive landscape is led by Groww, which holds the top position with roughly 30% market share and 1.37 crore active clients, while Angel One has overtaken Zerodha to become the second-largest broker with about 15% market share and 69.99 lakh active clients.",
+  "key_findings": [
+    {
+      "claim": "Groww is the largest stockbroker in India with ~30% market share and 1.37 crore active clients.",
+      "source": "https://www.thehindubusinessline.com/markets/angel-one-overtakes-zerodha-to-become-indias-second-largest-stockbroker-commands-nearly-15-market-share/article71673604.ece"
+    },
+    {
+      "claim": "Angel One overtook Zerodha to become the second-largest stockbroker in India, commanding nearly 15% market share with 69.99 lakh active clients as of October 2026.",
+      "source": "https://www.thehindubusinessline.com/markets/angel-one-overtakes-zerodha-to-become-indias-second-largest-stockbroker-commands-nearly-15-market-share/article71673604.ece"
+    },
+    {
+      "claim": "Zerodha is the third-largest stockbroker in India with ~14.5% market share and 67.59 lakh active clients after losing about 33,000 clients.",
+      "source": "https://www.thehindubusinessline.com/markets/angel-one-overtakes-zerodha-to-become-indias-second-largest-stockbroker-commands-nearly-15-market-share/article71673604.ece"
+    }
+  ],
+  "gaps": [],
+  "plan": [
+    {
+      "id": 1,
+      "description": "Search for top competitors of Zerodha in the Indian stockbroking industry to identify major players like Groww, Angel One, and Upstox.",
+      "status": "done",
+      "recovered_from_errors": false
+    },
+    {
+      "id": 2,
+      "description": "Search for recent financial metrics, user base statistics, or market share data comparing Zerodha and its main competitors.",
+      "status": "done",
+      "recovered_from_errors": true
+    },
+    {
+      "id": 3,
+      "description": "Fetch a detailed financial news or analysis web page discussing the competitive dynamics between Zerodha and discount brokers using fetch_page.",
+      "status": "done",
+      "recovered_from_errors": false
+    },
+    {
+      "id": 4,
+      "description": "Synthesize the findings into a concise competitive-landscape brief detailing Zerodha's market position, key rivals, strengths, and challenges.",
+      "status": "done",
+      "recovered_from_errors": false
+    }
+  ],
+  "failures_and_recovery": [
+    {
+      "step": 2,
+      "tool": "web_search",
+      "error": "web_search failed: No results found.",
+      "outcome": "step recovered"
+    }
+  ],
+  "execution": {
+    "model": "gemini-3.5-flash-lite",
+    "tool_calls": 4,
+    "tool_errors": 1,
+    "steps_recovered": 1,
+    "steps_failed": 0,
+    "tools_used": [
+      "fetch_page",
+      "web_search"
+    ],
+    "duration_s": 68.2,
+    "llm_usage": {
+      "calls": 10,
+      "input_tokens": 8882,
+      "output_tokens": 2111
+    }
+  }
+}

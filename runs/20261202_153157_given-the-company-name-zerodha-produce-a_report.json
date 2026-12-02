@@ -1,0 +1,75 @@
+{
+  "goal": "Given the company name Zerodha, produce a short competitive-landscape brief",
+  "interpretation": "Produce a competitive-landscape brief for Zerodha by identifying its top competitors, business models, and market standing in the Indian brokerage industry.",
+  "assumptions": [
+    "Zerodha is primarily known as an Indian financial services company offering retail and institutional brokerage, currencies, and commodities.",
+    "Competitors include discount and traditional brokers in India such as Groww, Angel One, Upstox, and ICICI Direct."
+  ],
+  "summary": "Zerodha is the second-largest discount broker in India, holding approximately 15% market share with around 6.8 million active clients. It trails behind Groww, which is the largest discount broker with a 27-29% market share, while Angel One closely follows Zerodha with a 14.9% market share. Zerodha's primary strengths include its pioneering flat-fee model, the Kite technology infrastructure, and its Varsity financial education initiative. However, the company faces intense competition from Groww's user-friendly interface and Angel One's aggressive pricing and advisory features.",
+  "key_findings": [
+    {
+      "claim": "Groww is the largest discount broker in India with roughly 27-29% market share and approximately 1.25 to 1.33 crore active clients.",
+      "source": "https://grokipedia.com/page/Comparison_of_Groww_Zerodha_Angel_One_and_Upstox"
+    },
+    {
+      "claim": "Zerodha is the second-largest discount broker in India with around 15% market share and approximately 6.8 million active clients.",
+      "source": "https://indianmarkets.org/2026/09/zerodha-vs-groww-vs-angel-one-vs-upstox-the-real-cost-of-your-trading-app/"
+    },
+    {
+      "claim": "Angel One follows closely behind Zerodha with about 14.9% market share and approximately 6.7 to 6.74 million active clients, while Upstox holds a smaller share.",
+      "source": "https://grokipedia.com/page/Comparison_of_Groww_Zerodha_Angel_One_and_Upstox"
+    },
+    {
+      "claim": "Zerodha's key strengths include its pioneering flat-fee model, robust tech infrastructure (Kite), and financial education initiatives (Varsity).",
+      "source": "https://indianmarkets.org/2026/09/zerodha-vs-groww-vs-angel-one-vs-upstox-the-real-cost-of-your-trading-app/"
+    }
+  ],
+  "gaps": [
+    "Detailed qualitative analysis of traditional brokers like ICICI Direct beyond the listed discount brokers.",
+    "Granular financial metrics and revenue figures for each competitor."
+  ],
+  "plan": [
+    {
+      "id": 1,
+      "description": "Search for Zerodha's main competitors and current market position in the Indian stock brokerage sector.",
+      "status": "done",
+      "recovered_from_errors": true
+    },
+    {
+      "id": 2,
+      "description": "Fetch details on top competitors like Groww, Angel One, and Upstox to compare their offerings, pricing, and user base.",
+      "status": "done",
+      "recovered_from_errors": false
+    },
+    {
+      "id": 3,
+      "description": "Synthesize the findings into a short competitive-landscape brief detailing Zerodha's market strengths, weaknesses, and key competitors.",
+      "status": "done",
+      "recovered_from_errors": false
+    }
+  ],
+  "failures_and_recovery": [
+    {
+      "step": 1,
+      "tool": "web_search",
+      "error": "web_search failed: No results found.",
+      "outcome": "step recovered"
+    }
+  ],
+  "execution": {
+    "model": "gemini-3.5-flash-lite",
+    "tool_calls": 3,
+    "tool_errors": 1,
+    "steps_recovered": 1,
+    "steps_failed": 0,
+    "tools_used": [
+      "web_search"
+    ],
+    "duration_s": 43.7,
+    "llm_usage": {
+      "calls": 8,
+      "input_tokens": 5644,
+      "output_tokens": 1616
+    }
+  }
+}

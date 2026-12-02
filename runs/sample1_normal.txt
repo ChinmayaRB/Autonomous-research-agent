@@ -1,0 +1,84 @@
+$ python main.py 'Given the company name Zerodha, produce a short competitive-landscape brief using public web data.'
+
+[   5.4s] GOAL        text=Given the company name Zerodha, produce a short competitive-landscape brief using public web data.
+[   6.9s] PLAN        interpretation=Research Zerodha's market position and identify its main competitors in the Indian brokerage industry to compile a competitive landscape brief.
+[   6.9s] ASSUMPTIONS items=["The competitive landscape brief should focus on major Indian discount and traditional stockbrokers competing with Zerodha.", "Publicly available financial and market share data as of the current year is sufficient f...
+[   6.9s] PLAN_STEP   id=1 | description=Search the web to identify Zerodha's top competitors in India's stock broking industry, such as Groww, Angel One, and Upstox.
+[   6.9s] PLAN_STEP   id=2 | description=Fetch a detailed market analysis or comparison page using fetch_page to gather specific metrics on user base, brokerage models, and market share.
+[   6.9s] PLAN_STEP   id=3 | description=Search for recent financial performance or business updates regarding Zerodha and its key rivals to capture current market trends.
+[   6.9s] PLAN_STEP   id=4 | description=Synthesize the gathered information into a structured competitive-landscape brief detailing Zerodha's strengths, market positioning, and key competitors.
+[   6.9s] STEP_START  step=1 | description=Search the web to identify Zerodha's top competitors in India's stock broking industry, such as Groww, Angel One, and Upstox.
+[   7.6s] THINK       step=1 | thought=I need to identify Zerodha's top competitors in India's stock broking industry by searching the web.
+[   7.6s] TOOL_CALL   step=1 | tool=web_search | args={"query": "Zerodha top competitors India stock broking industry Groww Angel One Upstox market share"}
+[  15.7s] TOOL_ERROR  step=1 | tool=web_search | error=web_search failed: No results found. | next=feeding error back to the LLM to choose a new approach
+[  16.6s] THINK       step=1 | thought=The previous specific search query returned no results. I will try a broader search query to find Zerodha's top competitors in India.
+[  16.6s] TOOL_CALL   step=1 | tool=web_search | args={"query": "Zerodha competitors India stock brokers Groww Angel One Upstox"}
+[  21.4s] TOOL_RESULT step=1 | tool=web_search | preview=[{"title": "Best Brokers in India 2026: Zerodha vs Upstox vs Groww", "url": "https://worldbestshares.com/best-brokers.html", "snippet": "Zerodha, Upstox, Angel
+[  22.2s] THINK       step=1 | thought=Fetch the Forbes article on Zerodha competitors to gather additional details on market positioning and key competitors.
+[  22.2s] TOOL_CALL   step=1 | tool=fetch_page | args={"url": "https://www.forbes.com/advisor/in/investing/zerodha-competitors/"}
+[  23.0s] TOOL_ERROR  step=1 | tool=fetch_page | error=Could not fetch https://www.forbes.com/advisor/in/investing/zerodha-competitors/: 403 Client Error: Forbidden for url: https://www.forbes.com/advisor/in/investing/zerodha-competitors/ | next=feeding error back to the LLM to choose a new approach
+[  24.5s] THINK       step=1 | thought=I have successfully identified Zerodha's top competitors in India's stock broking industry (Groww, Angel One, Upstox, Dhan, and 5Paisa) from multiple reliable search snippets, and Forbes/other fetch attempts were bloc...
+[  24.5s] STEP_END    step=1 | status=done | errors=2
+[  24.5s] STEP_START  step=2 | description=Fetch a detailed market analysis or comparison page using fetch_page to gather specific metrics on user base, brokerage models, and market share.
+[  25.2s] THINK       step=2 | thought=I will fetch a detailed comparison or market analysis page to gather specific metrics on user base, brokerage models, and market share of Zerodha and its top competitors.
+[  25.2s] TOOL_CALL   step=2 | tool=fetch_page | args={"url": "https://worldbestshares.com/best-brokers.html"}
+[  25.8s] TOOL_RESULT step=2 | tool=fetch_page | preview=Best Brokers in India 2026: Zerodha vs Upstox vs Groww Broker comparison · Updated June 2026 The Best Stock Brokers in India â An Honest 2026 Comparison Zerod
+[  27.1s] THINK       step=2 | thought=I have fetched detailed comparison data regarding Zerodha, Groww, Angel One, and Upstox from the worldbestshares.com page, covering user base, brokerage models, AMC, and platform features. I can now finish this step a...
+[  27.1s] STEP_END    step=2 | status=done | errors=0
+[  27.1s] STEP_START  step=3 | description=Search for recent financial performance or business updates regarding Zerodha and its key rivals to capture current market trends.
+[  27.8s] THINK       step=3 | thought=Search for recent financial performance or business updates regarding Zerodha, Groww, Angel One, and Upstox to capture current market trends.
+[  27.8s] TOOL_CALL   step=3 | tool=web_search | args={"query": "Zerodha Groww Angel One financial performance market share 2025 2026"}
+[  34.3s] TOOL_RESULT step=3 | tool=web_search | preview=[{"title": "Angel One overtakes Zerodha to become India\u2019s second-largest ...", "url": "https://www.thehindubusinessline.com/markets/angel-one-overtakes-zer
+[  35.7s] THINK       step=3 | thought=I have gathered recent 2026 data regarding market share and rankings. Groww is the clear leader in active investors and F&O, while Angel One recently overtook Zerodha for the second spot in terms of NSE active investo...
+[  35.7s] TOOL_CALL   step=3 | tool=fetch_page | args={"url": "https://www.thehindubusinessline.com/markets/angel-one-overtakes-zerodha-to-become-indias-second-largest-stockbroker-commands-nearly-15-market-share/article71673604.ece"}
+[  36.6s] TOOL_RESULT step=3 | tool=fetch_page | preview=Angel One overtakes Zerodha to become India’s second-largest stockbroker, commands nearly 15% market share - The HinduBusinessLine SENSEX 81,818.80 -713.39 NIFT
+[  38.4s] THINK       step=3 | thought=We have gathered recent market share and ranking updates as of late 2026. Groww is the clear leader with ~30% market share, Angel One has recently overtaken Zerodha to become the second-largest broker with ~15% market...
+[  38.4s] STEP_END    step=3 | status=done | errors=0
+[  38.4s] STEP_START  step=4 | description=Synthesize the gathered information into a structured competitive-landscape brief detailing Zerodha's strengths, market positioning, and key competitors.
+[  39.5s] THINK       step=4 | thought=All necessary information regarding Zerodha's competitive landscape, market share, active clients, and key competitors (Groww and Angel One) has been successfully gathered in previous steps. I will now synthesize this...
+[  39.5s] STEP_END    step=4 | status=done | errors=0
+[  39.5s] REPORT      action=writing final structured report
+
+======================================================================
+FINAL REPORT
+======================================================================
+# Agent Report
+
+**Goal:** Given the company name Zerodha, produce a short competitive-landscape brief using public web data.
+
+**Interpretation:** Research Zerodha's market position and identify its main competitors in the Indian brokerage industry to compile a competitive landscape brief.
+
+**Assumptions:**
+- The competitive landscape brief should focus on major Indian discount and traditional stockbrokers competing with Zerodha.
+- Publicly available financial and market share data as of the current year is sufficient for the brief.
+
+## Summary
+
+Zerodha operates in the Indian brokerage industry facing competition from several major discount and traditional stockbrokers. As of late 2026, Groww leads the market with approximately 30% market share, while Angel One has overtaken Zerodha to become the second-largest broker with nearly 15% market share (~69.99 lakh active clients). Zerodha currently sits in the third position with a market share of about 14.5% (~67.59 lakh active clients). Other notable competitors in this landscape include Upstox, Dhan, 5Paisa, and ICICI Direct.
+
+## Key Findings
+
+- Groww retains the top spot in the Indian stockbroker market with approximately 30% market share. ([source](https://www.thehindubusinessline.com/markets/angel-one-overtakes-zerodha-to-become-indias-second-largest-stockbroker-commands-nearly-15-market-share/article71673604.ece))
+- Angel One overtook Zerodha to become India's second-largest stockbroker with nearly 15% market share and 69.99 lakh active clients. ([source](https://www.thehindubusinessline.com/markets/angel-one-overtakes-zerodha-to-become-indias-second-largest-stockbroker-commands-nearly-15-market-share/article71673604.ece))
+- Zerodha dropped to the third position with a market share of about 14.5% and 67.59 lakh active clients. ([source](https://www.thehindubusinessline.com/markets/angel-one-overtakes-zerodha-to-become-indias-second-largest-stockbroker-commands-nearly-15-market-share/article71673604.ece))
+- Other key competitors in the Indian brokerage industry include Upstox, Dhan, 5Paisa, and ICICI Direct. ([source](https://worldbestshares.com/best-brokers.html))
+
+## What I Did and Why
+
+1. Search the web to identify Zerodha's top competitors in India's stock broking industry, such as Groww, Angel One, and Upstox. — _done, recovered from errors_
+2. Fetch a detailed market analysis or comparison page using fetch_page to gather specific metrics on user base, brokerage models, and market share. — _done_
+3. Search for recent financial performance or business updates regarding Zerodha and its key rivals to capture current market trends. — _done_
+4. Synthesize the gathered information into a structured competitive-landscape brief detailing Zerodha's strengths, market positioning, and key competitors. — _done_
+
+## Failures and Recovery
+
+- Step 1, `web_search`: web_search failed: No results found. → **step recovered**
+- Step 1, `fetch_page`: Could not fetch https://www.forbes.com/advisor/in/investing/zerodha-competitors/: 403 Client Error: Forbidden for url: https://www.forbes.com/advisor/in/investing/zerodha-competitors/ → **step recovered**
+
+## Run Statistics
+
+- Model: `gemini-3.5-flash-lite` · Duration: 44.0s
+- Tool calls: 6 (2 errors) · Tools used: fetch_page, web_search
+- LLM usage: {"calls": 12, "input_tokens": 11811, "output_tokens": 2173}
+
+Saved: D:\KodNest Project Task\autonomous-research-agent\runs\sample1_normal\20261202_194908_given-the-company-name-zerodha-produce-a_report.json / _report.md / _trace.json
